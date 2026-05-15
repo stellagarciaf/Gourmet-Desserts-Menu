@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Brigadeiros Gourmet</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- LOADING SCREEN -->
+
+<div id="loading">
+
+    <div class="loader-content">
+
+        <div class="docinho">
+            🍓
+        </div>
+
+        <h2>Carregando docinhos...</h2>
+
+    </div>
+
+</div>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="overlay"></div>
+
+        <div class="hero-content">
+            <h1>🍓 Doces Artesanais</h1>
+            <p>Feitos com carinho para adoçar seu dia</p>
+
+            <a href="#produtos" class="hero-btn">
+                Ver Cardápio
+            </a>
+        </div>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main>
+
+        <!-- FILTROS -->
+        <section id="filtros">
+            <button onclick="filtrar('todos')">Todos</button>
+            <button onclick="filtrar('brigadeiro')">Brigadeiros</button>
+            <button onclick="filtrar('bolo')">Bolos</button>
+            <button onclick="filtrar('personalizados')">Personalizados</button>
+        </section>
+
+        <!-- PRODUTOS -->
+        <section id="produtos"></section>
+
+    </main>
+
+    <!-- BOTÃO WHATS -->
+    <a 
+        href="https://wa.me/55SEUNUMERO"
+        target="_blank"
+        class="whatsapp-float"
+    >
+        💬
+    </a>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 • Doces Artesanais</p>
+    </footer>
+
+    <!-- MODAL -->
+
+<div id="modal" class="modal">
+
+    <div class="modal-content">
+
+        <span class="fechar">&times;</span>
+
+        <img id="modal-img" src="" alt="">
+
+        <div class="modal-info">
+
+            <h2 id="modal-titulo"></h2>
+
+            <p id="modal-descricao"></p>
+
+            <ul>
+                <li>📦 Caixa mínima: 6 unidades</li>
+                <li>📍 Entrega em Camaquã</li>
+                <li>💖 Produção artesanal</li>
+            </ul>
+
+            <h3 id="modal-preco"></h3>
+
+            <a
+                id="modal-whats"
+                href="#"
+                target="_blank"
+            >
+                Fazer Pedido
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
